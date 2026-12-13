@@ -1,7 +1,8 @@
 # Personal Expense Tracker
 
 Assignment 1 — Server-Side Programming Fundamentals with Node.js  
-Author: Ainabek Chingiskhan
+Author: Ainabek Chingiskhan 
+Group : IT-2502
 
 Record daily spending and see where your money goes.  
 The server is built with Node.js built-in modules only (no Express).
