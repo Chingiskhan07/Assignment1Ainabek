@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Expense Tracker</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <h1>Personal Expense Tracker</h1>
+
+  <h2>Add expense</h2>
+  <form id="form">
+    <input id="title" placeholder="Title">
+    <input id="amount" type="number" placeholder="Amount (KZT)">
+    <select id="category">
+      <option value="food">food</option>
+      <option value="transport">transport</option>
+      <option value="utilities">utilities</option>
+      <option value="entertainment">entertainment</option>
+      <option value="health">health</option>
+      <option value="education">education</option>
+      <option value="shopping">shopping</option>
+    </select>
+    <input id="date" type="date">
+    <input id="note" placeholder="Note">
+    <label><input id="paidByCard" type="checkbox"> Paid by card</label>
+    <button type="submit">Add</button>
+  </form>
+  <p id="message"></p>
+
+  <h2>My expenses</h2>
+  <label>Filter by category:
+    <select id="filter">
+      <option value="">all</option>
+      <option value="food">food</option>
+      <option value="transport">transport</option>
+      <option value="utilities">utilities</option>
+      <option value="entertainment">entertainment</option>
+      <option value="health">health</option>
+      <option value="education">education</option>
+      <option value="shopping">shopping</option>
+    </select>
+  </label>
+  <ul id="list"></ul>
+
+  <script src="/app.js"></script>
+</body>
+</html>

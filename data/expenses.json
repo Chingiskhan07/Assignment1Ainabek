@@ -1,0 +1,101 @@
+[
+  {
+    "id": "1",
+    "title": "Lunch at university canteen",
+    "amount": 1800,
+    "category": "food",
+    "date": "2026-12-01",
+    "note": "Plov and tea",
+    "paidByCard": true
+  },
+  {
+    "id": "2",
+    "title": "Bus card top-up",
+    "amount": 2000,
+    "category": "transport",
+    "date": "2026-12-02",
+    "note": "Onay card",
+    "paidByCard": false
+  },
+  {
+    "id": "3",
+    "title": "Groceries at Magnum",
+    "amount": 12500,
+    "category": "food",
+    "date": "2026-12-03",
+    "note": "Weekly shopping",
+    "paidByCard": true
+  },
+  {
+    "id": "4",
+    "title": "Mobile internet",
+    "amount": 3990,
+    "category": "utilities",
+    "date": "2026-12-04",
+    "note": "Monthly tariff",
+    "paidByCard": true
+  },
+  {
+    "id": "5",
+    "title": "Cinema ticket",
+    "amount": 2500,
+    "category": "entertainment",
+    "date": "2026-12-05",
+    "note": "Evening show with friends",
+    "paidByCard": true
+  },
+  {
+    "id": "6",
+    "title": "Pharmacy",
+    "amount": 4300,
+    "category": "health",
+    "date": "2026-12-06",
+    "note": "Vitamins and cold medicine",
+    "paidByCard": false
+  },
+  {
+    "id": "7",
+    "title": "Udemy course",
+    "amount": 6900,
+    "category": "education",
+    "date": "2026-12-08",
+    "note": "JavaScript course on sale",
+    "paidByCard": true
+  },
+  {
+    "id": "8",
+    "title": "Yandex Taxi",
+    "amount": 1450,
+    "category": "transport",
+    "date": "2026-12-10",
+    "note": "Late after classes",
+    "paidByCard": true
+  },
+  {
+    "title": "Coffee at Starbucks",
+    "amount": 1500,
+    "category": "food",
+    "date": "2026-12-12",
+    "note": "Before exam",
+    "paidByCard": true,
+    "id": "e10a6070-84ba-46d2-8ebf-de5c3b4ae3d7"
+  },
+  {
+    "title": "Coffee at Starbucks",
+    "amount": 1500,
+    "category": "food",
+    "date": "2026-12-12",
+    "note": "Before exam",
+    "paidByCard": true,
+    "id": "e019c820-9eec-4e6c-b718-20069a5fa49c"
+  },
+  {
+    "title": "Shawarma",
+    "amount": 1200,
+    "category": "food",
+    "date": "2026-12-13",
+    "note": "",
+    "paidByCard": true,
+    "id": "cfd1974a-7052-4cbf-b857-85e4c9b394c6"
+  }
+]
