@@ -81,15 +81,6 @@
     "id": "e10a6070-84ba-46d2-8ebf-de5c3b4ae3d7"
   },
   {
-    "title": "Coffee at Starbucks",
-    "amount": 1500,
-    "category": "food",
-    "date": "2026-12-12",
-    "note": "Before exam",
-    "paidByCard": true,
-    "id": "e019c820-9eec-4e6c-b718-20069a5fa49c"
-  },
-  {
     "title": "Shawarma",
     "amount": 1200,
     "category": "food",
